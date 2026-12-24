@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8e9eb">
+<title>10 anos de nós ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#d99aaa;--wine:#a95e73;--pale:#f8e9eb;--cream:#fffaf6;--ink:#57454a;--muted:#987d83;--shadow:0 14px 40px rgba(113,65,78,.10)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;overflow-x:hidden}button{font:inherit}section{padding:88px 22px;text-align:center}h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500}h2{color:var(--wine);font-size:clamp(2rem,6vw,2.65rem);margin-bottom:16px}p{font-size:15px;line-height:1.9}.eyebrow{color:var(--muted);font-size:11px;letter-spacing:3px;text-transform:uppercase;margin-bottom:15px}.button{display:inline-block;border:0;border-radius:999px;padding:14px 25px;background:var(--wine);color:white;cursor:pointer;text-decoration:none;transition:transform .2s,opacity .2s}.button:hover{transform:translateY(-2px);opacity:.92}
+.hero{min-height:100svh;padding:35px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 35%,#fff9f7 0,#f8e1e5 48%,#f4d7de 100%);position:relative;isolation:isolate}.hero:before,.hero:after{content:"♡";position:absolute;color:rgba(169,94,115,.16);font-size:100px;z-index:-1}.hero:before{top:12%;left:7%;transform:rotate(-18deg)}.hero:after{bottom:10%;right:7%;transform:rotate(15deg)}.date{color:var(--wine);font-size:11px;letter-spacing:4px;margin-bottom:27px}.heart{color:var(--wine);font-size:42px;margin-bottom:18px;animation:pulse 1.8s infinite}.hero h1{color:var(--wine);font-size:clamp(3.5rem,13vw,6rem);line-height:.98}.hero h1 em{font-weight:500}.hero p{max-width:330px;margin:25px 0 30px}.scroll-note{margin-top:45px;color:var(--muted);font-size:11px;letter-spacing:2px}@keyframes pulse{50%{transform:scale(1.15)}}
+.story{max-width:650px;margin:auto}.story .big{color:var(--wine);font:25px/1.5 "Playfair Display",serif;margin:25px 0}.story p+p{margin-top:13px}.music-section,.timeline-section,.letter-section{background:var(--pale)}.music-card{max-width:390px;margin:30px auto 0;padding:28px 22px;background:var(--cream);border-radius:22px;box-shadow:var(--shadow)}.cover{width:175px;aspect-ratio:1;margin:0 auto 20px;border-radius:18px;display:grid;place-items:center;color:white;font-size:58px;background:linear-gradient(145deg,#e7b6c1,#a95e73);box-shadow:0 10px 25px rgba(169,94,115,.2)}.music-card h3{color:var(--wine);font-size:25px}.artist{color:var(--muted);font-size:13px;margin:4px 0 20px}.music-help{color:var(--muted);font-size:12px;margin-top:13px}audio{display:none}
+.gallery-intro{max-width:520px;margin:auto}.gallery{max-width:760px;margin:38px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.polaroid{padding:9px 9px 17px;background:white;border-radius:5px;box-shadow:var(--shadow);transform:rotate(-1.5deg);transition:transform .25s}.polaroid:nth-child(even){transform:rotate(1.5deg)}.polaroid:hover{transform:rotate(0) translateY(-3px)}.polaroid img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#f1dfe2;border-radius:3px}.polaroid figcaption{color:var(--muted);font:14px "Playfair Display",serif;padding-top:12px}
+.timeline{max-width:500px;margin:35px auto 0;text-align:left}.event-list{border-left:2px solid #d9a1af;padding-left:25px}.event{position:relative;padding:0 0 32px}.event:last-child{padding-bottom:0}.event:before{content:"♥";position:absolute;left:-34px;top:0;color:var(--wine);background:var(--pale)}.event h3{color:var(--wine);font-size:23px;margin-bottom:5px}.event p{font-size:14px}
+.counter-card{max-width:440px;margin:30px auto 0;padding:32px 18px;border-radius:22px;background:var(--pale)}.days{color:var(--wine);font:clamp(2.7rem,10vw,3.5rem) "Playfair Display",serif}.counter-label{color:var(--muted);font-size:11px;letter-spacing:3px}.counter-detail{color:var(--wine);margin-top:17px;font-size:14px}
+.letter-paper{display:none;max-width:540px;margin:28px auto 0;padding:32px 27px;background:var(--cream);border-radius:14px;box-shadow:var(--shadow);text-align:left;animation:appear .6s ease}.letter-paper h2{font-size:30px}.letter-paper p{margin-top:15px}.signature{color:var(--wine);font:italic 24px "Playfair Display",serif;margin-top:28px}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.ending{padding:100px 24px;background:linear-gradient(145deg,#f8dfe4,#fffaf5)}.ending h2{font-size:clamp(2.2rem,8vw,3.1rem)}.ending p{max-width:350px;margin:20px auto}footer{padding:25px 15px;text-align:center;color:var(--muted);font-size:12px}
+@media(max-width:430px){section{padding:72px 18px}.gallery{gap:13px}.polaroid{padding:7px 7px 13px}.polaroid figcaption{font-size:12px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="date">25 DE DEZEMBRO DE 2016</div><div class="heart" aria-hidden="true">♥</div>
+<h1>10 anos<br><em>de nós.</em></h1>
+<p>Uma década desde aquele primeiro beijo. E ainda temos tantas páginas para escrever juntos.</p>
+<button class="button" onclick="goTo('historia')">Entre na nossa história ❤️</button>
+<div class="scroll-note">DESLIZE PARA CONTINUAR ↓</div>
+</header>
+<main>
+<section id="historia"><div class="story"><div class="eyebrow">Tudo começou com um beijo</div><h2>Era uma vez nós dois...</h2><p class="big">25 de dezembro de 2016.</p><p>Talvez naquele momento a gente não imaginasse quantas coisas a vida ainda reservaria para nós.</p><p>Dez anos de histórias, lembranças, desafios, conquistas e uma família.</p><p>E se tem uma coisa que eu sei, é que nossa história merece ser celebrada.</p></div></section>
+<section class="music-section"><div class="eyebrow">Nossa trilha sonora</div><h2>Uma música, mil lembranças.</h2><div class="music-card"><div class="cover" aria-hidden="true">♫</div><h3>A Distância</h3><div class="artist">Menores Atos</div><audio id="music" loop preload="none"><source src="musica.mp3" type="audio/mpeg">Seu navegador não suporta áudio.</audio><button class="button" id="musicButton" onclick="toggleMusic()">▶ Tocar nossa música</button><p class="music-help" id="musicStatus">Toque para ouvir nossa trilha sonora.</p></div></section>
+<section><div class="gallery-intro"><div class="eyebrow">Nossos momentos</div><h2>Pequenos pedaços de nós.</h2><p>Porque algumas lembranças merecem morar para sempre aqui.</p></div>
+<div class="gallery">
+<figure class="polaroid"><img src="foto1.jpg" alt="Lucas, Evelyn e Estela em família" loading="lazy"><figcaption>Nossa família ❤️</figcaption></figure>
+<figure class="polaroid"><img src="foto2.jpg" alt="Um momento especial em família" loading="lazy"><figcaption>Um momento especial</figcaption></figure>
+<figure class="polaroid"><img src="foto3.jpg" alt="Uma lembrança do casal" loading="lazy"><figcaption>Uma lembrança feliz</figcaption></figure>
+<figure class="polaroid"><img src="foto4.jpg" alt="Lucas e Evelyn juntos" loading="lazy"><figcaption>Nós dois</figcaption></figure>
+<figure class="polaroid"><img src="foto5.jpg" alt="Mais um capítulo da nossa história" loading="lazy"><figcaption>Mais um capítulo</figcaption></figure>
+<figure class="polaroid"><img src="foto6.jpg" alt="Uma memória para guardar" loading="lazy"><figcaption>Para guardar sempre</figcaption></figure>
+</div></section>
+<section class="timeline-section"><div class="eyebrow">Uma vida de lembranças</div><h2>Nossos capítulos.</h2><div class="timeline"><div class="event-list">
+<article class="event"><h3>2016</h3><p>Nosso primeiro beijo. O início de uma história.</p></article>
+<article class="event"><h3>Novos capítulos</h3><p>Os momentos que construíram nossa caminhada.</p></article>
+<article class="event"><h3>Nossa família</h3><p>Uma das partes mais especiais da nossa história.</p></article>
+<article class="event"><h3>2026</h3><p>Dez anos de nós. E ainda temos muito pela frente.</p></article>
+</div></div></section>
+<section><div class="eyebrow">Desde 25.12.2016</div><h2>O tempo passa...</h2><div class="counter-card"><div class="days" id="days">—</div><div class="counter-label">DIAS DE HISTÓRIA</div><div class="counter-detail" id="timeTogether">Contando nosso tempo juntos...</div></div><p style="margin-top:20px">O melhor ainda pode estar por vir. ❤️</p></section>
+<section class="letter-section"><div class="eyebrow">De mim para você</div><h2>Uma última surpresa...</h2><p>Tem algumas coisas que eu quero te dizer.</p><button class="button" style="margin-top:22px" onclick="openLetter()">Abrir minha carta 💌</button>
+<article class="letter-paper" id="letter"><h2>Para Evelyn.</h2><p>Meu amor,</p><p>Dez anos atrás, no dia 25 de dezembro, a gente deu nosso primeiro beijo.</p><p>Hoje olho para trás e vejo quantas coisas vivemos, quantos momentos compartilhamos e quantas páginas escrevemos juntos.</p><p>Não somos uma história perfeita. Mas somos uma história real, construída por duas pessoas que têm muito a compartilhar.</p><p>Obrigado por nossa família, por nossa caminhada e por todos os capítulos que ainda quero viver ao seu lado.</p><p>Se eu pudesse voltar naquele dia, daria aquele beijo novamente.</p><div class="signature">Com todo meu amor,<br>Lucas. ❤️</div></article></section>
+<section class="ending"><div class="heart" aria-hidden="true">♥</div><h2>Por mais mil capítulos.</h2><p>25.12.2016 — 25.12.2026<br>Dez anos de uma história que continua sendo escrita.</p><h2>Eu te amo.</h2></section>
+</main>
+<footer>Feito com amor por Lucas ❤️<br>Nossa história, nosso cantinho.</footer>
+<script>
+const startDate = new Date(2016, 11, 25, 0, 0, 0);
+function updateCounter(){
+ const now=new Date(), elapsed=Math.max(0,now.getTime()-startDate.getTime()), days=Math.floor(elapsed/86400000);
+ let years=now.getFullYear()-startDate.getFullYear(), months=now.getMonth()-startDate.getMonth();
+ if(now.getDate()<startDate.getDate()) months--;
+ if(months<0){years--;months+=12;}
+ document.getElementById("days").textContent=days.toLocaleString("pt-BR");
+ document.getElementById("timeTogether").textContent=`${years} anos e ${months} meses juntos ❤️`;
+}
+function goTo(id){document.getElementById(id).scrollIntoView({behavior:"smooth"});}
+async function toggleMusic(){
+ const audio=document.getElementById("music"),button=document.getElementById("musicButton"),status=document.getElementById("musicStatus");
+ if(audio.paused){try{await audio.play();button.textContent="Ⅱ Pausar música";status.textContent="Tocando para nós dois ❤️";}catch(e){status.textContent="Não consegui abrir musica.mp3. Confira se o arquivo está junto do index.html.";}}
+ else{audio.pause();button.textContent="▶ Tocar nossa música";status.textContent="Música pausada.";}
+}
+function openLetter(){const letter=document.getElementById("letter");letter.style.display="block";letter.scrollIntoView({behavior:"smooth",block:"center"});}
+updateCounter();setInterval(updateCounter,60000);
+</script>
+</body>
+</html>
